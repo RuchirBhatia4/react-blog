@@ -73,3 +73,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ## Run
 npm install
 npm start
+
+## Features
+- Basic blog UI
+- Components + routing practice
